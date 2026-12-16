@@ -1,0 +1,15 @@
+{
+  "programa": "Mentoria de Carreira da Biblioteca (fictício)",
+  "referencia": "2026-12-16",
+  "mentores": [
+    {"nome": "Alice (fictícia)", "areas": ["carreira"], "capacidade": 2, "interesses": ["entrevistas", "currículo"]},
+    {"nome": "Beto (fictício)", "areas": ["financas-pessoais"], "capacidade": 1, "interesses": ["orçamento"]}
+  ],
+  "mentorados": [
+    {"nome": "Cris (fictícia)", "area": "carreira", "objetivo": "voltar ao mercado de trabalho", "interesses": ["currículo", "entrevistas"]},
+    {"nome": "Davi (fictício)", "area": "financas-pessoais", "objetivo": "sair do rotativo do cartão", "interesses": ["orçamento"]}
+  ],
+  "encontros": [
+    {"mentor": "Alice (fictícia)", "mentorado": "Cris (fictícia)", "data": "2026-12-08", "tema": "reescrita do currículo"}
+  ]
+}
